@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/floricultura-bot/_next/static/chunks/1cvv2oyvkddxx.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/floricultura-bot/_next/static/chunks/1v4qghd0pwxjg.js"
+6:"/floricultura-bot/_next/static/chunks/2jys_90z9knua.js"
+7:I[36768,["$2","$5","$6"],"default"]
+8:I[42859,["$2"],"Ondinha"]
+c:I[47257,["$2"],"ClientPageRoot"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+18:I[68027,["$2"],"default",1]
+:HL["/floricultura-bot/_next/static/chunks/0f9z1nx0d--4u.css","style"]
+a:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Lc",null,{"Component":"$7","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@d","$@e"]}}],[["$","script","script-0",{"src":"/floricultura-bot/_next/static/chunks/1v4qghd0pwxjg.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/floricultura-bot/_next/static/chunks/2jys_90z9knua.js","async":true,"nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/floricultura-bot/_next/static/chunks/0f9z1nx0d--4u.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/floricultura-bot/_next/static/chunks/1cvv2oyvkddxx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"shTfkG_variable s8BzDG_variable j_oe6q_variable","children":["$","body",null,{"className":"min-h-dvh antialiased","children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L7",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[["$","link","0",{"rel":"stylesheet","href":"/floricultura-bot/_next/static/chunks/0f9z1nx0d--4u.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Np_ZVV18WdxzGqru72_Fl"}
+a:C
+d:{}
+e:"$b:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fffaf6"}]]
+11:null
+17:[["$","title","0",{"children":"Floricultura Rosa Linda — flores entregues em Barra de São Francisco"}],["$","meta","1",{"name":"description","content":"Buquês, arranjos, cestas e orquídeas em Barra de São Francisco/ES. Escolha no site e confirme pelo WhatsApp."}]]
